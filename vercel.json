@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "links-fernanda.vercel.app" }],
+      "destination": "https://links.fernanda.femo.com.br/$1",
+      "permanent": true
+    }
+  ]
+}
